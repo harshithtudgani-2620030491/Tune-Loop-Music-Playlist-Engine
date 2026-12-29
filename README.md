@@ -1,47 +1,11 @@
-# TuneLoop – Music Playlist Management System
+# TuneLoop – Music Playlist Engine Using DSA
 
 ## Abstract
-TuneLoop is a console-based music playlist management system developed using Java and Data Structures and Algorithms. It allows users to manage songs, navigate through playlists, search for songs, calculate playback duration and identify consecutive songs that fit within a specified time limit.
 
-## DSA Concepts Used
+TuneLoop is a Java-based music playlist management system designed to demonstrate the practical application of Data Structures and Algorithms (DSA) in music management. The system provides an interactive, menu-driven interface that allows users to add, remove, search, display and navigate songs within a playlist.
 
-- Arrays
-- Array Traversal
-- Linear Search
-- Recursion
-- Prefix Sum
-- Sliding Window
-- Two Pointers
-- Circular Indexing
-- Time and Space Complexity Analysis
+The project utilizes arrays for storing song titles and durations, recursion for calculating total playlist duration, and linear search for retrieving songs. Advanced algorithmic techniques such as sliding window, prefix sum and two pointers are implemented to identify consecutive songs within a specified time limit, calculate selected playlist durations and reverse the playback order. Circular indexing enables seamless navigation between the first and last songs.
 
-## Features
+The primary objective of TuneLoop is to demonstrate how different algorithmic techniques can improve data management, computational efficiency and problem-solving in real-world applications. The project also emphasizes time and space complexity analysis while providing a foundation for developing more advanced music playlist management systems.
 
-- Add and remove songs
-- Display playlist
-- Next and previous song navigation
-- Search songs by title
-- Calculate total playlist duration
-- Calculate duration of a selected range
-- Find consecutive songs within a time limit
-- Reverse playlist order
-
-## Technologies Used
-
-- Java
-- Java Scanner
-- GitHub
-
-## How to Run
-
-Compile the program:
-
-`javac TuneLoop.java`
-
-Execute the program:
-
-`java TuneLoop`
-
-## Project Area
-
-Data Structures and Algorithms – Music Playlist Management.
+**Keywords:** Java, Data Structures and Algorithms, Arrays, Recursion, Linear Search, Sliding Window, Prefix Sum, Two Pointers, Circular Indexing, Music Playlist Management.
