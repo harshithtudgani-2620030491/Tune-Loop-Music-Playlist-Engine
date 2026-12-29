@@ -1,4 +1,4 @@
-# TuneLoop – Music Playlist Engine Using DSA
+# TuneLoop – Music Playlist Engine 
 
 ## Abstract
 
